@@ -1,7 +1,8 @@
 
 [White paper of project](http://moonshard.io/docs/white-paper.pdf
 
-ENG
+### ENG
+
 Users and businesses install the MoonShard mobile and/or desktop application.
 MoonShard automatically integrates devices that are located close to each other and/or are connected to the same Wi-Fi network into a p2p mesh network, which doesn’t require internet access to function.
 Users in the same local network can access communities in the MoonShard application, i.e. local chat rooms and channels created by the members of this local network.
@@ -12,7 +13,8 @@ Using MoonShard, businesses can create their local communities (channels or chat
 MoonShard looks like a messaging application that integrates location as an inherent part of the user experience. It allows for consumer activation, when they are in the right place, and links their activity to the location.
 MoonShard provides businesses with a set of tools to increase user engagement. Users can also find other nearby users and chat with them directly.
 
-RU
+### RU
+
 MoonShard - не блокируемый мессенджер. Смысл в гиперлокальных чатах такой, что мы обеспечиваем общение устройств на локации в любых полевых условиях.
 
 Целевой портрет пользователя платформы: Молодые люди, миллениалы  и следующее поколение 
