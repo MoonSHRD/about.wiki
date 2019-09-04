@@ -1,1 +1,1 @@
-Welcome to the about wiki!
+About project and how we work
