@@ -1,6 +1,6 @@
 Поддерживать репозитории в порядке помогает настроенная система лейблов.
 
-### По типам:
+### Type:
 * type: bug
 * type: enhancement
 * type: feature request
@@ -12,7 +12,7 @@
 * middle priority
 * low-priority
 
-### category:
+### Category:
 * p2p
 * ux/ui
 * matrix
